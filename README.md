@@ -1,1 +1,0 @@
-# GCP-PaaS-SecuringSecrets
